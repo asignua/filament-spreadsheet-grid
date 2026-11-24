@@ -313,6 +313,8 @@ See [CHANGELOG.md](https://github.com/asignua/filament-spreadsheet-grid/blob/mai
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
 
+Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
+
 ## License
 
 MIT. See [LICENSE.md](https://github.com/asignua/filament-spreadsheet-grid/blob/main/LICENSE.md).
